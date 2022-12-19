@@ -6,3 +6,27 @@ The adapter attached to EEM module
 Complete module with CPCIS adapter and shield
 
 ![](https://user-images.githubusercontent.com/4325054/84835690-6f480400-b034-11ea-819a-6c4bb75ab3b2.jpg)
+
+# Compatibility matrix
+
+### :exclamation: **CPCIs controllers and peripherals are not compatible neither with DIOT nor with Sinara!** :exclamation: 
+
+|                   | DIOT Backplane | DIOT Peripheral | Sinara Peripheral |
+|:-----------------:|:--------------:|:---------------:|:-----------------:|
+| DIOT Backplane    | :heavy_minus_sign:              |                 |                   |
+| DIOT Peripheral   | :heavy_check_mark:              | :heavy_minus_sign:               |                   |
+| Sinara Peripheral | :heavy_check_mark:              | :heavy_minus_sign:               | :heavy_minus_sign:                 |
+| DIOT Controller   | :heavy_check_mark:              | :heavy_check_mark:               | :heavy_check_mark:                 |
+| Kasli Controller  | :heavy_check_mark:              |  :grey_question:               | :heavy_check_mark:                 |
+
+Legend:
+
+* :heavy_check_mark: - compatible configuration
+* :heavy_minus_sign: - irrelevant configuration
+* :grey_question: - may be incompatible (although may work in some cases, to some extent
+
+Legend:
+
+* :heavy_check_mark: - compatible configuration
+* :heavy_minus_sign: - irrelevant configuration
+* :grey_question: - may be incompatible (although may work in some cases, to some extent
